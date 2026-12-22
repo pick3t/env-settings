@@ -59,6 +59,24 @@ config.keys = {
             mods = 'ALT'
         }
     },
+-- Jotaro background image
+config.background = {
+	{
+		source = {
+			File = wezterm.config_dir .. "/Jotaro in Midnight Ink.png",
+		},
+		width = "Cover",
+		height = "Cover",
+		horizontal_align = "Right",
+		vertical_align = "Middle",
+
+		-- 调整背景亮度
+		hsb = {
+			brightness = 0.6,
+			saturation = 1.0,
+			hue = 1.0,
+		},
+	},
 }
 
 -- and finally, return the configuration to wezterm
